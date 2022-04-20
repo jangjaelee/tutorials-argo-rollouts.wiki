@@ -16,6 +16,12 @@ Rollouts의 사용 가능한 모든 필드에 대한설명으로 Blue/Green과 C
 
 &nbsp;
 
+## Rollout Object API Spec
+
+![Rollout_spec_diagram.png](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/Rollout_spec_diagram.png?raw=true)
+
+&nbsp;
+
 ## Rollout Cheat Sheet
 
 🗃️ **원본 이미지 : [https://raw.githubusercontent.com/jangjaelee/tutorials-argo-rollouts/main/cheat_sheet/Rollout_Cheat_Sheet.png](https://raw.githubusercontent.com/jangjaelee/tutorials-argo-rollouts/main/cheat_sheet/Rollout_Cheat_Sheet.png)**

@@ -340,8 +340,6 @@ replicaset.apps/canary-demo-6f8b8d584    4         4         4       9m     cana
 
 ![argo-rollouts-demo-argocd-animate-02.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo-argocd-animate-02.gif?raw=true)
 
-![argo-rollouts-demo-argocd-02.png](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo_canary-02.gif?raw=true)
-
 - **canary-preview-demo 접속 화면**
 
 ![argo-rollouts-demo_canary-03.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo_canary-03.gif?raw=true)

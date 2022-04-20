@@ -10,7 +10,7 @@ Argo Rollouts는 Kubernetes 클러스터에 blue-green, canary, canary analysis,
 
 또한, 선택사항으로 *[ingress controllers](https://kubernetes.io/docs/concepts/services-networking/ingress/)* 및 *Service Mesh*와 통합되어 traffic shaping 기능을 활용하여 업데이트 중에 traffice을 새 버전으로 점진적으로 전환할 수 있습니다.
 
-추가적으로, Argo Rollouts은 다양한 제공자의 쿼리 및 메트릭 수집을 해석할 수 있으며, 업데이트 중에 주요 KPI(Key Performance Indicator - 색심성과지표)를 확인하고 쿼리와 메트릭 수집을 사용하여 자동화된 배포 및 롤백을 구축할 수 있습니다.
+추가적으로, Argo Rollouts은 다양한 제공자의 쿼리 및 메트릭 수집을 해석할 수 있으며, 업데이트 중에 주요 KPI(Key Performance Indicator - 핵심 성과 지표)를 확인하고 쿼리와 메트릭 수집을 사용하여 자동화된 배포 및 롤백을 구축할 수 있습니다.
 
 &nbsp;
 
@@ -32,7 +32,7 @@ Argo Rollouts의 주요 기능(특징)은 다음과 같습니다.
 
 ## Architecture
 
-![argo-rollout-architecture.png](Introduction%20to%20Argo%20Rollouts%20146719f504ed41898c257d76edd5a1ae/argo-rollout-architecture.png)
+![argo-rollout-architecture.png](https://raw.githubusercontent.com/jangjaelee/tutorials-argo-rollouts/main/img/argo-rollout-architecture.png)
 
 ## Components
 

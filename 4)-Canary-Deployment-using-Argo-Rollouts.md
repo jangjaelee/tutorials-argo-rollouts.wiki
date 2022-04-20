@@ -247,7 +247,7 @@ Argo CD UI와 Argo Rollout UI에서도 배포된 resources와 Network Traffic이
 
 ## Step 2. Update Application
 
-Demo Application을 업데이트 하면 Rollout이 어떻게 Canary 배포가 어떻게 진행되는지 알아보겠습니다.
+Demo Application을 업데이트 하면 Rollout이 어떻게 Canary 배포를 진행하는지 알아보겠습니다.
 
 다음은 `Rollout` resource에 명시한 canary strategy 이며, 4단계로 진행 됩니다.
 

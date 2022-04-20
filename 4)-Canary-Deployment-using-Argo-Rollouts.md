@@ -318,6 +318,20 @@ canary-demo의 rollout이 revision: 2가 새로 생긴 것이 보이시죠?
 
 `strategy.canary.steps.setWeight: 20` 필드지시에 따라 새 애플리케이션이 생성되고 트래픽의 20%는 새 버전으로 유입되게 됩니다.
 
+새 애플리케이셔 Pod는 새 `replicaset` resource에 생성이 되며, 트래픽의 분할은 `metadata.labels`의 `pod-template-hash` 필드 지시어를 사용하여 기존 애플리케이션과 새 애플리케이션에 전달하게 됩니다.
+
+`Pod Template Hash`에 대해서는 다음에 자세하게 다루기로 하겠습니다.
+
+```
+$ kubectl get rollouts,replicaset
+NAME                              DESIRED   CURRENT   UP-TO-DATE   AVAILABLE   AGE
+rollout.argoproj.io/canary-demo   5         5         1            5           9m
+
+NAME                                     DESIRED   CURRENT   READY   AGE    CONTAINERS    IMAGES                          SELECTOR
+replicaset.apps/canary-demo-689684c976   1         1         1       3m     canary-demo   argoproj/rollouts-demo:yellow   app=canary-demo,rollouts-pod-template-hash=689684c976
+replicaset.apps/canary-demo-6f8b8d584    4         4         4       9m     canary-demo   argoproj/rollouts-demo:blue     app=canary-demo,rollouts-pod-template-hash=6f8b8d584
+```
+
 - **Argo Rollouts UI 접속 화면**
 
 ![argo-rollouts-demo-canary-UI-02.png](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo-canary-UI-02.png?raw=true)

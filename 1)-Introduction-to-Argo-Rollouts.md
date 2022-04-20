@@ -61,7 +61,7 @@ Argo Rollouts의 주요 기능(특징)은 다음과 같습니다.
     
     Argo Rollouts은 몇가지 인기 있는 메트릭 제공자가 기본통합되며, `Analysis` resource는 자동으로 롤아웃 승격하거나 롤백을 할 수 있음
     
-- [**Argo Rollouts CLI](https://argoproj.github.io/argo-rollouts/features/kubectl-plugin/) and [integrated UI Dashboard](https://argoproj.github.io/argo-rollouts/dashboard/)**
+- **[Argo Rollouts CLI](https://argoproj.github.io/argo-rollouts/features/kubectl-plugin/)** and **[integrated UI Dashboard](https://argoproj.github.io/argo-rollouts/dashboard/)**
     
     kubectl 명령을 확장하여 plugin 형태로 CLI를 통해 시각화를 제공하며, 내장된 사용자 인터페이스 대시보드(UI Dashboard)를 사용하여 브라우저에서 시각화를 제공
     

@@ -336,7 +336,7 @@ canary-demo의 rollout이 revision: 2가 새로 생긴 것이 보이시죠?
 
 ![argo-rollouts-demo_canary-02.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo_canary-02.gif?raw=true)
 
-Weight 20% 적용후 일시 중단 되어 있는 현 상태를 Promote 명령어를 사용하여 new ReplicaSet가 stable 버전으로 승격 될수 있게 중단된 업데이트를 계속 진행합니다.
+Weight 20% 적용후 일시 중단 되어 있는 현 상태를 Promote 명령어를 사용하여 new ReplicaSet을 stable 버전으로 승격 될수 있게 중단된 업데이트를 계속 진행합니다.
 
 ```bash
 $ kubectl argo rollouts promote canary-demo

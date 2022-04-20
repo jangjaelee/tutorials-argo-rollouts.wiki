@@ -239,11 +239,11 @@ Argo CD UI와 Argo Rollout UI에서도 배포된 resources와 Network Traffic이
 
 - **Argo Rollouts UI 접속 화면**
 
-![argo-rollouts-demo-canary-UI-01.png](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo-canary-UI-01.png)
+![argo-rollouts-demo-canary-UI-01.png](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo-canary-UI-01.png?raw=true)
 
 - **Demo Application (Blue) 접속 화면**
 
-![argo-rollouts-demo_canary-01.gif](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo_canary-01.gif)
+![argo-rollouts-demo_canary-01.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo_canary-01.gif?raw=true)
 
 ## Step 2. Update Application
 
@@ -320,21 +320,21 @@ canary-demo의 rollout이 revision: 2가 새로 생긴 것이 보이시죠?
 
 - **Argo Rollouts UI 접속 화면**
 
-![argo-rollouts-demo-canary-UI-02.png](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo-canary-UI-02.png)
+![argo-rollouts-demo-canary-UI-02.png](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo-canary-UI-02.png?raw=true)
 
 - **Argo CD UI 접속 화면**
 
-![argo-rollouts-demo-argocd-animate-02.gif](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo-argocd-animate-02.gif)
+![argo-rollouts-demo-argocd-animate-02.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo-argocd-animate-02.gif?raw=true)
 
-![argo-rollouts-demo-argocd-02.png](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo-argocd-02.png)
+![argo-rollouts-demo-argocd-02.png](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo_canary-02.gif?raw=true)
 
 - **canary-preview-demo 접속 화면**
 
-![argo-rollouts-demo_canary-03.gif](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo_canary-03.gif)
+![argo-rollouts-demo_canary-03.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo_canary-03.gif?raw=true)
 
 - **canary-demo trafficWeight 20% 적용후 접속 화면**
 
-![argo-rollouts-demo_canary-02.gif](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo_canary-02.gif)
+![argo-rollouts-demo_canary-02.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo_canary-02.gif?raw=true)
 
 Weight 20% 적용후 일시 중단 되어 있는 현 상태를 Promote 명령어를 사용하여 new ReplicaSet가 stable 버전으로 승격 될수 있게 중단된 업데이트를 계속 진행합니다.
 
@@ -383,21 +383,21 @@ Argo CD UI와 Argo Rollouts UI에서 Pod가 new ReplicaSet으로 업데이트 �
 
 - **Argo CD UI**
 
-![argo-rollouts-demo-argocd-animate-03.gif](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo-argocd-animate-03.gif)
+![argo-rollouts-demo-argocd-animate-03.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo-argocd-animate-03.gif?raw=true)
 
 - **Argo Rollouts UI**
 
-![argo-rollouts-demo-canary-UI-03.png](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo-canary-UI-03.png)
+![argo-rollouts-demo-canary-UI-03.png](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo-canary-UI-03.png?raw=true)
 
-![argo-rollouts-demo-canary-UI-04.png](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo-canary-UI-04.png)
+![argo-rollouts-demo-canary-UI-04.png](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo-canary-UI-04.png?raw=true)
 
 - **canary-demo trafficWeight 20 ~ 80% 적용후 접속화면**
 
-![argo-rollouts-demo_canary-04.gif](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo_canary-04.gif)
+![argo-rollouts-demo_canary-04.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo_canary-04.gif?raw=true)
 
 - **new Demo Application (yellow) 접속 화면**
 
-![argo-rollouts-demo_canary-03.gif](Canary%20Deployment%20using%20Argo%20Rollouts%20ed37060cb3b4464aa7c30cd673d17c53/argo-rollouts-demo_canary-03.gif)
+![argo-rollouts-demo_canary-03.gif](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/argo-rollouts-demo_canary-03.gif?raw=true)
 
 지금까지 Argo Rollouts을 사용한 Canary Deployment에 대해서 알아 보았습니다.
 

@@ -402,7 +402,8 @@ Argo CD UI와 Argo Rollouts UI에서 Pod가 new ReplicaSet으로 업데이트 �
 지금까지 Argo Rollouts을 사용한 Canary Deployment에 대해서 알아 보았습니다.
 
 Rollout resource에 대한 추가적인 옵션과 설명은 다음 링크에서 확인하여 고급 배포 전략을 구현해보시기 바랍니다.
-[Rollouts Specification](https://github.com/jangjaelee/tutorials-argo-rollouts/wiki/3)-Rollouts-Specification)
+
+[Rollouts Specification](https://github.com/jangjaelee/tutorials-argo-rollouts/wiki/3\)-Rollouts-Specification)
 
 &nbsp;
 

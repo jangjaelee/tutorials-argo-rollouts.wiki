@@ -15,4 +15,5 @@
 ### [**2) Installing Argo Rollouts**](https://github.com/jangjaelee/tutorials-argo-rollouts/wiki/2\)-Installing-Argo-Rollouts)
 ### [**3) Rollouts Specification**](https://github.com/jangjaelee/tutorials-argo-rollouts/wiki/3\)-Rollouts-Specification)
 ### [**4) User Management with Keycloak**](https://github.com/jangjaelee/tutorials-argocd/wiki/4\)-User-Management-with-Keycloak)
-### [**5) Deploy - Sock-Shop : A Microservice Demo Application**](https://github.com/jangjaelee/tutorials-argocd/wiki/5\)-Deploy-a-Sock-Shop\(Microservice-Demo-Application\))
+### 5) Automate Canary Analysis [작성중]
+### 6) How to keep traffic to pod during update (Rollouts Pod Template Hash) [작성중]

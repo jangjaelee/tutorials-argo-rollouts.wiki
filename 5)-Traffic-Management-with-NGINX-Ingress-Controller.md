@@ -34,7 +34,7 @@ NGINX Ingress Controller를 사용하여 두 개의 Ingress Object를 사용하�
 
 ![TrafficManagement_with_NGINX-Ingress-Controller.png](https://github.com/jangjaelee/tutorials-argo-rollouts/blob/main/img/TrafficManagement_with_NGINX-Ingress-Controller.png?raw=true)
 
-NGINX Ingerss Controller는 몇 가지 annotations을 사용하여 두 개의 Ingress Object 간에 트래픽을 분할하는 기능을 제공하며 이를 사용 하여 Canary 배포 전략을 구현 할 수 있습니다. Canary annotations의 자세한 설명을 아래의 링크를 참조하시기 바랍니다.
+NGINX Ingerss Controller는 몇 가지 annotations을 사용하여 두 개의 Ingress Object 간에 트래픽을 분할하는 기능을 제공하며 이를 사용 하여 Canary 배포 전략을 구현 할 수 있습니다. Canary annotations의 자세한 설명은 아래 링크를 참조하시기 바랍니다.
 
 - ***for Canary annotation of NGINX Ingress Controller***
     

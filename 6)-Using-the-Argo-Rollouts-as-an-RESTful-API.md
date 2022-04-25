@@ -16,6 +16,8 @@ Argo Rollouts는 API 명세 파일은 제공 하고 있지만, Argo CD와 같이
 
 [Installing Argo Rollouts - Argo Rollouts 설치편](https://github.com/jangjaelee/tutorials-argo-rollouts/wiki/2\)-Installing-Argo-Rollouts)
 
+&nbsp; 
+
 🛑 ***Argo Rollouts의 Swagger UI - Rest API Documentation 기능은 정식으로 제공하는 기능이 아니므로 오류가 있을 수 있으며, Production 환경에서의 사용은 지양하며 모든 책임은 사용자에게 있습니다.***
 
 &nbsp;

@@ -13,6 +13,7 @@ Argo Rollouts는 API 명세 파일은 제공 하고 있지만, Argo CD와 같이
 본 문서는 API 명세서를 브라우저에서 편하게 보기 위해 `Swagger UI`를 설치하고, Argo Rollouts의 RESTful APIs의 간략한 사용방법을 다룹니다.
 
 💡 *시작하기에 앞서 Argo Rollouts의 UI Dashboard가 반드시 설치되어 있어야 하오니 필자의 지난 글 중 Installing Argo Rollouts 설치편을 참조 하시어 UI Dashboard를 활성화(설치)를 해주시기 바랍니다.*
+
 [Installing Argo Rollouts - Argo Rollouts 설치편](https://github.com/jangjaelee/tutorials-argo-rollouts/wiki/2\)-Installing-Argo-Rollouts)
 
 🛑 ***Argo Rollouts의 Swagger UI - Rest API Documentation 기능은 정식으로 제공하는 기능이 아니므로 오류가 있을 수 있으며, Production 환경에서의 사용은 지양하며 모든 책임은 사용자에게 있습니다.***

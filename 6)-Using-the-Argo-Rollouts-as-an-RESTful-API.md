@@ -120,7 +120,7 @@ Swagger Ui의 URL이 [*http://192.168.1.101:31737*](http://192.168.1.101:31737) 
 
 ex) http://192.168.1.101:31737/swagger-ui/
 
-![argo_rollouts_swagger-ui-01.png](Using%20the%20Argo%20Rollouts%20as%20an%20RESTful%20API%201e0681b68eca43758d1ed99163f650b9/argo_rollouts_swagger-ui-01.png)
+![argo_rollouts_swagger-ui-01.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/argo_rollouts_swagger-ui-01.png?raw=true)
 
 RolloutService의 API 명세서를 보면 Rollouts의 상태를 볼 수 있는 watch, Rollouts의 restart, retry, undo, abort 그리고 canary 및 blue/green 배포 진행시 승인을 위한 promote 등이 지원되는 것을 알 수 있습니다.
 
@@ -130,7 +130,7 @@ RolloutService의 API 명세서를 보면 Rollouts의 상태를 볼 수 있는 w
 
 Service의 NodePort로 Swagger-UI에 접속해서 API 사용방법을 살펴보면 Argo Rollouts의 API 서버가 아닌 Swagger-UI의 Request URL로 표기되며 해당 URL로 API를 호출하면 `404 Not Found` 에러가 발생합니다.
 
-![argo_rollouts_swagger-ui-02.png](Using%20the%20Argo%20Rollouts%20as%20an%20RESTful%20API%201e0681b68eca43758d1ed99163f650b9/argo_rollouts_swagger-ui-02.png)
+![argo_rollouts_swagger-ui-02.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/argo_rollouts_swagger-ui-02.png?raw=true)
 
 Swagger-UI에서 접속한 hostname을 사용하기 때문에 발생하는 문제로 Ingress를 사용하여 해결하겠습니다.
 
@@ -173,7 +173,7 @@ spec:
 
 필자의 경우 접속 호스트로 argorollouts.awx.kr을 사용하였으며, path로 /swagger-ui를 사용하였으로 접속 URL은 [`http://argorollouts.awx.kr/swagger-ui/`](https://argorollouts.awx.kr/swagger-ui/) 입니다.
 
-![argo_rollouts_swagger-ui-03.png](Using%20the%20Argo%20Rollouts%20as%20an%20RESTful%20API%201e0681b68eca43758d1ed99163f650b9/argo_rollouts_swagger-ui-03.png)
+![argo_rollouts_swagger-ui-03.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/argo_rollouts_swagger-ui-03.png?raw=true)
 
 지금까지 Swagger UI 설치를 알아 보았습니다.
 

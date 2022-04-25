@@ -128,6 +128,10 @@ RolloutService의 API 명세서를 보면 Rollouts의 상태를 볼 수 있는 w
 
 💡 Argo Rollouts API로 접속을 하기 위해서는 Argo Rollouts UI Dashboard가 필요하며 UI Dashboard는 필자의 지난 글 Installing Argo Rollouts 편의 UI Dashboard 활성화를 참조하시기 바랍니다.
 
+[Installing Argo Rollouts - Argo Rollouts 설치편](https://github.com/jangjaelee/tutorials-argo-rollouts/wiki/2\)-Installing-Argo-Rollouts)
+
+&nbsp; 
+
 Service의 NodePort로 Swagger-UI에 접속해서 API 사용방법을 살펴보면 Argo Rollouts의 API 서버가 아닌 Swagger-UI의 Request URL로 표기되며 해당 URL로 API를 호출하면 `404 Not Found` 에러가 발생합니다.
 
 ![argo_rollouts_swagger-ui-02.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/argo_rollouts_swagger-ui-02.png?raw=true)

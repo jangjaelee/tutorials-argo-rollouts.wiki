@@ -393,7 +393,7 @@ NAME                                     KIND        STATUS        AGE    INFO
 
 ### Step 2.4. Restart (rollout.RestartRolloutRequest)
 
-Pod를 모드 재시작 합니다.
+모든 Pod를 재시작 합니다.
 
 ```bash
 curl -s -L -X 'PUT' \

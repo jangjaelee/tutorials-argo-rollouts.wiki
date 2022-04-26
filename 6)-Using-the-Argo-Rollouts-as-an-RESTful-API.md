@@ -122,7 +122,7 @@ ex) http://192.168.1.101:31737/swagger-ui/
 
 ![argo_rollouts_swagger-ui-01.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/argo_rollouts_swagger-ui-01.png?raw=true)
 
-RolloutService의 API 명세서를 보면 Rollouts의 상태를 볼 수 있는 watch, Rollouts의 restart, retry, undo, abort 그리고 canary 및 blue/green 배포 진행시 승인을 위한 promote 등이 지원되는 것을 알 수 있습니다.
+RolloutService의 API 명세서를 보면 Rollouts의 상태를 볼 수 있는 watch, restart, retry, undo, abort 그리고 canary 및 blue/green 배포 진행시 승인을 위한 promote 등이 지원되는 것을 알 수 있습니다.
 
 ### Step 1.3. Setting Ingress
 
@@ -181,6 +181,7 @@ spec:
 
 지금까지 Swagger UI 설치를 알아 보았습니다.
 
+&nbsp;
 &nbsp;
 
 ## Step 2. Using REST APIs

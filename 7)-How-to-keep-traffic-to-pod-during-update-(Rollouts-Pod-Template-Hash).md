@@ -57,7 +57,7 @@ Rollout도 Deployment와 비슷하게 Service, ReplicaSet 그리고 Pod에  `met
 
 Deployment도 ReplicaSet에 Pod를 찾기 위해 Pod Template Hash 레이블을 사용 하며, RollingUpdate 배포 전략을 통해 애플리케이션을 업데이트 할 때도 사용됩니다.
 
-Rollout의 `rollout-pod-template-hash`와 Deployment의 `pod-template-hash`가 Selector와 Labes에 어떻게 적용 되어 있는지 살펴 보겠습니다.
+Rollout의 `rollout-pod-template-hash`와 Deployment의 `pod-template-hash`가 Selector와 Labels에 어떻게 적용 되어 있는지 살펴 보겠습니다.
 
 여기 nginx-demo 이름의 rollout과 deployment 리소스가 각각 있습니다.
 
@@ -96,7 +96,7 @@ Labels:         app=nginx-demo
                 pod-template-hash=679fcb9b68
 ```
 
-describe로 보는 바와 같이 Selector와 Labes에 각각 ReplicaSet를 구분 할 수 있는 `rollout-pod-template-hash`와 `pod-template-hash`가 주입된 것을 알 수 있습니다.
+describe로 보는 바와 같이 Selector와 Labels에 각각 ReplicaSet를 구분 할 수 있는 `rollout-pod-template-hash`와 `pod-template-hash`가 각각 주입된 것을 알 수 있습니다.
 
 Pod 리스트를 출력하면 Rollout와 Deployment로 배포된 ReplicaSet에 묶어진 Pods의 이름은 다음의 규칙으로 배포 됩니다.
 
@@ -144,7 +144,7 @@ Annotations:  cni.projectcalico.org/containerID: 5fdfbcedf1792a4263528665ea79869
               cni.projectcalico.org/podIPs: 172.16.10.112/32
 ```
 
-Pod 또한 ReplicaSet와 마찬가지로 Selector와 Labes에 각각 `rollout-pod-template-hash`와 `pod-template-hash`가 주입된 것을 알 수 있습니다.
+Pod 또한 ReplicaSet와 마찬가지로 Selector와 Labels에 각각 `rollout-pod-template-hash`와 `pod-template-hash`가 주입된 것을 알 수 있습니다.
 
 &nbsp;
 

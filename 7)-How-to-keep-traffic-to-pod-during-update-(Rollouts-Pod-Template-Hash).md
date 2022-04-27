@@ -51,7 +51,7 @@ Kubernetes Deployment도 source를 열어 보면 new Deployment를 생성할 때
 
 Rollout도 Deployment와 비슷하게 Service, ReplicaSet 그리고 Pod에  `metadata.labels` 와 `spec.selector.matchLabels` 의 `rollouts-pod-templat-hash`필드 지시자에 해시(hash)  레이블을 주입하여 Pod를 찾아가게 됩니다.
 
-![Rollouts-Pod-Template-Hash.png](How%20to%20keep%20traffic%20to%20pod%20during%20update%20(Rollouts%20c201bcc31776401ea0033ff76b60d3ff/Rollouts-Pod-Template-Hash.png)
+![Rollouts-Pod-Template-Hash.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/Rollouts-Pod-Template-Hash.png?raw=true)
 
 ## Rollout Pod Template Hash (Rollout) vs Pod Template Hash (Deployment)
 
@@ -156,7 +156,7 @@ Pod 또한 ReplicaSet와 마찬가지로 Selector와 Labes에 각각 `rollout-po
 
 📄 [https://github.com/argoproj/argo-rollouts/blob/master/pkg/apis/rollouts/v1alpha1/types.go](https://github.com/argoproj/argo-rollouts/blob/master/pkg/apis/rollouts/v1alpha1/types.go)
 
-![argo_rollouts_source-types_go-01.png](How%20to%20keep%20traffic%20to%20pod%20during%20update%20(Rollouts%20c201bcc31776401ea0033ff76b60d3ff/argo_rollouts_source-types_go-01.png)
+![argo_rollouts_source-types_go-01.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/argo_rollouts_source-types_go-01.png?raw=true)
 
 Rollout의 배포 전략 Blue/Green과 Canary으로 업데이트가 진행 될 때 Service resource의 selector에 labels 삽입 할 때 rollouts-pod-template-hash와 hash를 함께 삽업하여, 트래픽 라우팅이 Pod를 찾아갈 수 있게 정의 하게 됩니다.
 
@@ -164,13 +164,13 @@ rollout/service.go Source Code는 Rollout이 생성될 때 Service resource에 s
 
 📄 [https://github.com/argoproj/argo-rollouts/blob/master/rollout/service.go](https://github.com/argoproj/argo-rollouts/blob/master/rollout/service.go)
 
-![argo_rollouts_source-rollout-service_go-01.png](How%20to%20keep%20traffic%20to%20pod%20during%20update%20(Rollouts%20c201bcc31776401ea0033ff76b60d3ff/argo_rollouts_source-rollout-service_go-01.png)
+![argo_rollouts_source-rollout-service_go-01.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/argo_rollouts_source-rollout-service_go-01.png?raw=true)
 
 service/service.go Source Code는 Service resource에서 삽입된 selector를 제거하는 로직이 구현되어 있습니다.
 
 📄 [https://github.com/argoproj/argo-rollouts/blob/master/service/service.go](https://github.com/argoproj/argo-rollouts/blob/master/service/service.go)
 
-![argo_rollouts_source-service-service_go-01.png](How%20to%20keep%20traffic%20to%20pod%20during%20update%20(Rollouts%20c201bcc31776401ea0033ff76b60d3ff/argo_rollouts_source-service-service_go-01.png)
+![argo_rollouts_source-service-service_go-01.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/argo_rollouts_source-service-service_go-01.png?raw=true)
 
 지금까지 Rollout이 어떻게 Pod까지 트래픽 라우팅을 결정하고 유지하는지 그리고 Rollout와 Deployment에 대한 차이점을 알오 보았습니다.
 

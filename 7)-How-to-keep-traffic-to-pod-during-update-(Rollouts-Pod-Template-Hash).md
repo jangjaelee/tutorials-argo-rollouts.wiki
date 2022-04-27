@@ -8,7 +8,7 @@
 
 ## Overview
 
-Argo Rollouts의 Rollout resource로 애플리케이션(Pods)를 생성하고 새 애플리케이션(new Pods)을 업데이트 하게 되었을때 새 애플리케이션(new Pods)과 이전 애플리케이션(old Pods)를 찾아가기 원리(mechanism)이 어떻게 되는지 알아봅니다.
+Argo Rollouts의 Rollout resource로 애플리케이션(Pods)를 생성하고 새 애플리케이션(new Pods)을 업데이트 하게 되었을때 새 애플리케이션(new Pods)과 이전 애플리케이션(old Pods)을 찾아가는 원리(mechanism)는 어떻게 되는지 알아봅니다.
 
 &nbsp;
 

@@ -18,7 +18,7 @@ Argo Rollouts의 Rollout resource로 애플리케이션(Pods)를 생성하고 �
 
 Rollout resource(object)는 대부분이 Deployment resource 규격과 구성이 동일하며, strategy 부분에 차이가 있습니다.
 
-![Rollout_vs_Deployment-01.png](How%20to%20keep%20traffic%20to%20pod%20during%20update%20(Rollouts%20c201bcc31776401ea0033ff76b60d3ff/Rollout_vs_Deployment-01.png)
+![Rollout_vs_Deployment-01.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/Rollout_vs_Deployment-01.png?raw=true)
 
 또한, Rollout은 Deployment와 마찬가지로 Rollout을 생성하면 Kubernetes Core Resource의 ReplicaSet과 Pod가 배포되며, source를 열어보면 ReplicaSet와 Pod의 생성과 MatchLabels을 위해 `metav1.LabelSelector([https://pkg.go.dev/k8s.io/apimachinery/pkg/apis/meta/v1#LabelSelector](https://pkg.go.dev/k8s.io/apimachinery/pkg/apis/meta/v1#LabelSelector))`와 `corev1.PodTemplate([https://pkg.go.dev/k8s.io/api/core/v1#PodTemplateSpec](https://pkg.go.dev/k8s.io/api/core/v1#PodTemplateSpec))`  를 사용하고 있다는 것을 알 수 있습니다.
 
@@ -27,7 +27,7 @@ Rollout resource(object)는 대부분이 Deployment resource 규격과 구성이
 
 📄 [https://github.com/argoproj/argo-rollouts/blob/master/pkg/apis/rollouts/v1alpha1/types.go](https://github.com/argoproj/argo-rollouts/blob/master/pkg/apis/rollouts/v1alpha1/types.go)
 
-![argo_rollouts-Rollout_spec_type-go-source-01.png](How%20to%20keep%20traffic%20to%20pod%20during%20update%20(Rollouts%20c201bcc31776401ea0033ff76b60d3ff/argo_rollouts-Rollout_spec_type-go-source-01.png)
+![argo_rollouts-Rollout_spec_type-go-source-01.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/argo_rollouts-Rollout_spec_type-go-source-01.png?raw=true)
 
 &nbsp;
 
@@ -39,7 +39,7 @@ Kubernetes Deployment도 source를 열어 보면 new Deployment를 생성할 때
 
 다음은 Rollout와 Deployment의 Specification에 대한 type.go soruce code 구조체 입니다.
 
-![Rollout_vs_Deployment-02.png](How%20to%20keep%20traffic%20to%20pod%20during%20update%20(Rollouts%20c201bcc31776401ea0033ff76b60d3ff/Rollout_vs_Deployment-02.png)
+![Rollout_vs_Deployment-02.png](https://github.com/jangjaelee/tutorials-argo-rollouts/raw/main/img/Rollout_vs_Deployment-02.png?raw=true)
 
 &nbsp;
 

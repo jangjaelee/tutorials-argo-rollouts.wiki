@@ -64,7 +64,7 @@ $ helm show values cetic/swaggerui > swagger-ui-values.yaml
 
 추출한 파일 `swagger-ui-values.yaml` 파일에서`swaggerui.jsonUrl : <API 명세파일 위치 Url>` 필드와  `swaggerui.server.url : <Argo Rollouts UI Dashboard Url>` 필드를 본인의 환경에 맞게 수정 합니다.
 
-💡`swaggerui.jsonUrl`에는 Argo Rollouts의 API 명세파일의 URL(아래 링크)를 넣어주세요.
+💡`swaggerui.json` Url에는 Argo Rollouts의 API 명세파일의 URL(아래 링크)를 넣어주세요.
 
 🔗 [https://raw.githubusercontent.com/argoproj/argo-rollouts/master/pkg/apiclient/rollout/rollout.swagger.json](https://raw.githubusercontent.com/argoproj/argo-rollouts/master/pkg/apiclient/rollout/rollout.swagger.json)
 
